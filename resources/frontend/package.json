@@ -39,7 +39,7 @@
         "@coreui/vue": "^3.1.1",
         "@coreui/vue-chartjs": "^1.0.5",
         "@fortawesome/fontawesome-free": "^5.14.0",
-        "axios": "^0.19.2",
+        "axios": "^0.34.0",
         "lodash": "^4.17.20",
         "moment": "^2.27.0",
         "node-sass": "^8.0.0",
